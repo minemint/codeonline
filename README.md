@@ -1,5 +1,7 @@
 # CodeOnline — Online Code Compiler
 
+**Live demo:** https://minemint.github.io/codeonline/
+
 A clean, minimal web app for writing and running code in **20 languages** right in your browser — plus a **Web mode** with a live HTML/CSS/JS preview. Built with Vite, React, TypeScript and the Monaco editor (the editor that powers VS Code).
 
 ![CodeOnline dark theme](final_dark_python.png)
