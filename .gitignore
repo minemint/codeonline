@@ -1,0 +1,15 @@
+node_modules
+dist
+.cache
+.playwright-mcp
+
+# test / QA artifacts
+t*.png
+gui-test-screenshots
+
+# local env (optional CORS proxy base URL)
+.env
+.env.local
+
+# session-internal files
+.zcode/
